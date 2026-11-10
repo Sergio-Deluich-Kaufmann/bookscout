@@ -9,7 +9,7 @@ function fail($code, $message) {
     exit;
 }
 
-const MAX_BYTES = 5 * 1024 * 1024;
+const MAX_BYTES = 10 * 1024 * 1024;
 
 if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
     fail(405, 'Use POST');
@@ -30,7 +30,7 @@ if ($file['error'] !== UPLOAD_ERR_OK) {
     fail(400, $messages[$file['error']] ?? 'The upload failed');
 }
 if ($file['size'] > MAX_BYTES) {
-    fail(413, 'The image is too large (5 MB limit)');
+    fail(413, 'The image is too large (10 MB limit)');
 }
 
 // trust the file's contents, not its name or the type the browser claims

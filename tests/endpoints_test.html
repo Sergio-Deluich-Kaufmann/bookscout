@@ -1,0 +1,105 @@
+<!-- endpoints_test.html - standalone checks for the PHP scripts, with default values and without data_browser.js.
+     Each button calls one script and shows the reply; "Run all" runs them in order.
+     Insert adds a throwaway book that Delete removes again. Save overwrites data/books.json with the database list. -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>PHP endpoint tests</title>
+    <style>
+        body { font-family: sans-serif; max-width: 640px; margin: 24px auto; padding: 0 16px; }
+        button { margin: 0 6px 6px 0; padding: 6px 12px; }
+        li { margin: 4px 0; }
+    </style>
+</head>
+
+<body>
+    <h1>PHP endpoint tests</h1>
+    <p>Run these through <code>http://localhost</code>. Order matters for update and delete: insert first.</p>
+    <p>
+        <button data-test="load">load.php</button>
+        <button data-test="insert">insert.php</button>
+        <button data-test="update">update.php</button>
+        <button data-test="remove">delete.php</button>
+        <button data-test="save">save.php</button>
+        <button id="all"><b>Run all</b></button>
+        <a href="upload_test.html">upload.php test page</a>
+    </p>
+    <ul id="out"></ul>
+
+    <script>
+        var out = document.getElementById('out');
+        var state = { id: null };   // id of the throwaway book made by the insert test
+        var DEFAULT_BOOK = { title: 'Default value', author: 'Default value', pages: 1, is_read: 0, genre: 'design', cover: '' };
+
+        function show(name, ok, detail) {
+            var li = document.createElement('li');
+            li.textContent = (ok ? 'PASS ' : 'FAIL ') + name + ' - ' + detail;
+            li.style.color = ok ? 'green' : 'crimson';
+            out.appendChild(li);
+            return ok;
+        }
+
+        // GET when there is no body, otherwise POST it as JSON; always resolves with {status, data}
+        function call(url, body) {
+            var options = body === undefined ? {} : {
+                method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body)
+            };
+            return fetch(url, options).then(function (r) {
+                return r.json().catch(function () { return null; }).then(function (data) { return { status: r.status, data: data }; });
+            });
+        }
+
+        var tests = {
+            load: function () {
+                return call('../php/load.php').then(function (r) {
+                    var ok = r.status === 200 && Array.isArray(r.data);
+                    return show('load.php', ok, ok ? r.data.length + ' books' : 'status ' + r.status);
+                });
+            },
+            insert: function () {
+                return call('../php/insert.php', DEFAULT_BOOK).then(function (r) {
+                    state.id = r.data && r.data.book ? r.data.book.id : null;
+                    return show('insert.php', r.status === 201 && !!state.id, state.id ? 'new book id ' + state.id : 'status ' + r.status);
+                });
+            },
+            update: function () {
+                if (!state.id) return Promise.resolve(show('update.php', false, 'run insert first'));
+                var changed = Object.assign({}, DEFAULT_BOOK, { id: state.id, title: 'Default value (updated)' });
+                return call('../php/update.php', changed).then(function (r) {
+                    var ok = r.status === 200 && r.data.book.title === 'Default value (updated)';
+                    return show('update.php', ok, 'status ' + r.status);
+                });
+            },
+            remove: function () {
+                if (!state.id) return Promise.resolve(show('delete.php', false, 'run insert first'));
+                return call('../php/delete.php', { id: state.id }).then(function (r) {
+                    var ok = r.status === 200 && r.data.deleted === 1;
+                    if (ok) state.id = null;
+                    return show('delete.php', ok, ok ? 'throwaway book removed' : 'status ' + r.status);
+                });
+            },
+            save: function () {
+                return call('../php/load.php').then(function (list) {
+                    return call('../php/save.php', list.data);
+                }).then(function (r) {
+                    var ok = r.status === 200 && r.data.status === 1;
+                    return show('save.php', ok, ok ? r.data.saved + ' books written to data/books.json' : 'status ' + r.status);
+                });
+            }
+        };
+
+        document.querySelectorAll('[data-test]').forEach(function (b) {
+            b.addEventListener('click', function () { tests[b.dataset.test](); });
+        });
+
+        document.getElementById('all').addEventListener('click', function () {
+            ['load', 'insert', 'update', 'remove', 'save'].reduce(function (chain, name) {
+                return chain.then(function () { return tests[name](); });
+            }, Promise.resolve());
+        });
+    </script>
+</body>
+
+</html>

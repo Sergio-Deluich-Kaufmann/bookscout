@@ -22,7 +22,7 @@ class Book {
 // Browser controller
 const Browser = (() => {
     const ROWS_PER_PAGE = 1;
-    const MAX_COVER_BYTES = 5 * 1024 * 1024;   // same limit as php/upload.php
+    const MAX_COVER_BYTES = 10 * 1024 * 1024;   // same limit as php/upload.php
     let booksPerPage = 6;   // columns x ROWS_PER_PAGE, kept in sync with the grid by fitPageSize()
 
     // state variables
@@ -254,7 +254,7 @@ const Browser = (() => {
             var file = e.target.files[0];
             if (!file) return;
             if (file.size > MAX_COVER_BYTES) {
-                alert('That image is too large (the limit is 5 MB).');
+                alert('That image is too large (the limit is 10 MB).');
                 e.target.value = '';
                 return;
             }

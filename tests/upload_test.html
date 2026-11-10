@@ -1,0 +1,19 @@
+<!-- upload_test.html - standalone page that posts a file straight to ../php/upload.php with a plain form
+     submit (no AJAX), so upload.php can be tested on its own. The reply is shown as JSON in the browser. -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>upload.php test</title>
+</head>
+
+<body>
+    <h1>upload.php test</h1>
+    <form action="../php/upload.php" method="post" enctype="multipart/form-data">
+        <input type="file" name="cover" accept="image/*" required>
+        <button type="submit">Upload</button>
+    </form>
+</body>
+
+</html>

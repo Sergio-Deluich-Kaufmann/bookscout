@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Book Catalog</title>
+
+    <!-- Google Fonts: Kulim Park -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kulim+Park:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Lucide icons (CDN) -->
+    <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+
+    <link rel="stylesheet" href="data_browser.css" />
+</head>
+
+<body>
+    <div class="layout" id="layout">
+
+        <!-- ===== Side menu ===== -->
+        <aside class="sidebar" id="sidebar" aria-label="Search, sort, filter and record actions">
+            <div class="brand">Book Catalog</div>
+
+            <div class="field">
+                <label for="search">Search</label>
+                <div class="input-wrap">
+                    <i data-lucide="search"></i>
+                    <input type="text" id="search" placeholder="Search a book" autocomplete="off" />
+                </div>
+            </div>
+
+            <div class="field">
+                <label for="sort">Sort by</label>
+                <select id="sort">
+                    <option value="id">Default (ID)</option>
+                    <option value="title">Title (A–Z)</option>
+                    <option value="author">Author (A–Z)</option>
+                    <option value="pages">Pages</option>
+                </select>
+            </div>
+
+            <div class="field">
+                <label for="category">Category</label>
+                <select id="category">
+                    <option value="">All categories</option>
+                    <option value="self-help">Self-Help</option>
+                    <option value="psychology">Psychology</option>
+                    <option value="business">Business</option>
+                    <option value="design">Design</option>
+                    <option value="programming">Programming</option>
+                    <option value="philosophy">Philosophy</option>
+                </select>
+            </div>
+
+            <!-- Data management -->
+            <div class="data-actions">
+                <button type="button" class="btn btn-soft" id="load-btn" title="Reload the books from the database">
+                    <i data-lucide="refresh-cw"></i> <span>Load</span>
+                </button>
+                <button type="button" class="btn btn-soft" id="save-btn" title="Write a backup copy to data/books.json on the server">
+                    <i data-lucide="save"></i> <span>Save</span>
+                </button>
+            </div>
+
+            <!-- Record actions -->
+            <div class="record-actions">
+                <button type="button" class="btn btn-primary" id="insert-btn">
+                    <i data-lucide="circle-plus"></i> Insert New Book
+                </button>
+                <button type="button" class="btn btn-outline" id="edit-btn">
+                    <i data-lucide="pencil"></i> Edit Metadata
+                </button>
+                <button type="button" class="btn btn-danger" id="delete-btn">
+                    <i data-lucide="trash-2"></i> Delete Record
+                </button>
+            </div>
+        </aside>
+
+        <!-- Collapse / expand the side menu -->
+        <button type="button" class="sidebar-toggle" id="sidebar-toggle" aria-label="Toggle menu" aria-expanded="true">
+            <i data-lucide="chevron-left" class="ico-collapse"></i>
+            <i data-lucide="chevron-right" class="ico-expand"></i>
+        </button>
+
+        <!-- ===== Output ===== -->
+        <section class="catalog" aria-label="Book collection">
+            <div class="catalog-top">
+                <span class="book-total" title="Total books">
+                    <i data-lucide="book-open"></i> <span id="book-count">0</span>
+                </span>
+            </div>
+
+            <!-- cards rendered by Browser.render() in data_browser.js -->
+            <div class="grid-scroll">
+                <div class="book-grid" id="book-grid"></div>
+            </div>
+
+            <footer class="pagination">
+                <p class="pg-item">Item <span id="item-index">–</span> of <span id="item-total">0</span></p>
+                <p class="pg-page">Page <span id="counter">1</span></p>
+                <div class="page-buttons">
+                    <button type="button" id="first-btn" aria-label="First page">
+                        <i data-lucide="chevrons-left"></i>
+                    </button>
+                    <button type="button" id="prev-btn" aria-label="Previous page">
+                        <i data-lucide="chevron-left"></i>
+                    </button>
+                    <button type="button" id="next-btn" aria-label="Next page">
+                        <i data-lucide="chevron-right"></i>
+                    </button>
+                    <button type="button" id="last-btn" aria-label="Last page">
+                        <i data-lucide="chevrons-right"></i>
+                    </button>
+                </div>
+            </footer>
+        </section>
+    </div>
+
+    <script src="data_browser.js"></script>
+    <!-- Boot Lucide after DOM is ready -->
+    <script>if (window.lucide) lucide.createIcons();</script>
+</body>
+
+</html>

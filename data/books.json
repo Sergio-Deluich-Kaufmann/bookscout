@@ -1,0 +1,326 @@
+[
+    {
+        "id": 1,
+        "title": "Thinking, Fast and Slow",
+        "author": "Daniel Kahneman",
+        "pages": 499,
+        "is_read": 0,
+        "genre": "psychology",
+        "cover": "uploads/thinking_fast_and_slow.png"
+    },
+    {
+        "id": 2,
+        "title": "Grokking Algorithms",
+        "author": "Aditya Bhargava",
+        "pages": 256,
+        "is_read": 0,
+        "genre": "Technology",
+        "cover": "uploads/grokking_algorithms.png"
+    },
+    {
+        "id": 3,
+        "title": "Make Your Bed",
+        "author": "William H. McRaven",
+        "pages": 144,
+        "is_read": 0,
+        "genre": "self-help",
+        "cover": "uploads/make_your_bed.png"
+    },
+    {
+        "id": 4,
+        "title": "The Design of Everyday Things",
+        "author": "Don Norman",
+        "pages": 368,
+        "is_read": 0,
+        "genre": "design",
+        "cover": "uploads/the_design_of_everyday_things.png"
+    },
+    {
+        "id": 5,
+        "title": "Hooked",
+        "author": "Nir Eyal",
+        "pages": 256,
+        "is_read": 0,
+        "genre": "business",
+        "cover": "uploads/hooked.png"
+    },
+    {
+        "id": 6,
+        "title": "12 Rules for Life",
+        "author": "Jordan B. Peterson",
+        "pages": 448,
+        "is_read": 0,
+        "genre": "self-help",
+        "cover": "uploads/12_rules_for_life.png"
+    },
+    {
+        "id": 7,
+        "title": "Surrounded by Idiots",
+        "author": "Thomas Erikson",
+        "pages": 0,
+        "is_read": 0,
+        "genre": "psychology",
+        "cover": "uploads/surrounded_by_idiots.png"
+    },
+    {
+        "id": 8,
+        "title": "So Good They Can't Ignore You",
+        "author": "Cal Newport",
+        "pages": 288,
+        "is_read": 0,
+        "genre": "business",
+        "cover": "uploads/so_good_they_cant_ignore_you.png"
+    },
+    {
+        "id": 9,
+        "title": "Click",
+        "author": "Ori Brafman & Rom Brafman",
+        "pages": 0,
+        "is_read": 0,
+        "genre": "psychology",
+        "cover": "uploads/click.png"
+    },
+    {
+        "id": 10,
+        "title": "How to Win Friends and Influence People",
+        "author": "Dale Carnegie",
+        "pages": 288,
+        "is_read": 0,
+        "genre": "self-help",
+        "cover": "uploads/how_to_win_friends_and_influence_people.png"
+    },
+    {
+        "id": 11,
+        "title": "The Stoicism Book of Quotes",
+        "author": "TODO",
+        "pages": 0,
+        "is_read": 0,
+        "genre": "philosophy",
+        "cover": "uploads/the_stoicism_book_of_quotes.png"
+    },
+    {
+        "id": 12,
+        "title": "Everything Is F*cked",
+        "author": "Mark Manson",
+        "pages": 288,
+        "is_read": 0,
+        "genre": "self-help",
+        "cover": "uploads/everything_is_fcked.png"
+    },
+    {
+        "id": 13,
+        "title": "The Charisma Myth",
+        "author": "Olivia Fox Cabane",
+        "pages": 0,
+        "is_read": 0,
+        "genre": "psychology",
+        "cover": "uploads/the_charisma_myth.png"
+    },
+    {
+        "id": 14,
+        "title": "Single on Purpose",
+        "author": "John Kim",
+        "pages": 0,
+        "is_read": 0,
+        "genre": "self-help",
+        "cover": "uploads/single_on_purpose.png"
+    },
+    {
+        "id": 15,
+        "title": "The Way of the Superior Man",
+        "author": "David Deida",
+        "pages": 0,
+        "is_read": 0,
+        "genre": "self-help",
+        "cover": "uploads/the_way_of_the_superior_man.png"
+    },
+    {
+        "id": 16,
+        "title": "The Body Keeps the Score",
+        "author": "Bessel van der Kolk",
+        "pages": 464,
+        "is_read": 0,
+        "genre": "Psychology",
+        "cover": "uploads/The Body Keeps the Score.png"
+    },
+    {
+        "id": 17,
+        "title": "Influence",
+        "author": "Robert Cialdini",
+        "pages": 336,
+        "is_read": 0,
+        "genre": "Psychology",
+        "cover": "uploads/Influence.png"
+    },
+    {
+        "id": 18,
+        "title": "Zero to One",
+        "author": "Peter Thiel",
+        "pages": 224,
+        "is_read": 0,
+        "genre": "Business",
+        "cover": "uploads/Zero to One.png"
+    },
+    {
+        "id": 19,
+        "title": "The Lean Startup",
+        "author": "Eric Ries",
+        "pages": 336,
+        "is_read": 0,
+        "genre": "Business",
+        "cover": "uploads/The Lean Startup.png"
+    },
+    {
+        "id": 20,
+        "title": "Good to Great",
+        "author": "Jim Collins",
+        "pages": 320,
+        "is_read": 0,
+        "genre": "Business",
+        "cover": "uploads/Good to Great.png"
+    },
+    {
+        "id": 21,
+        "title": "Never Split the Difference",
+        "author": "Chris Voss",
+        "pages": 288,
+        "is_read": 0,
+        "genre": "Business",
+        "cover": "uploads/Never Split the Difference.png"
+    },
+    {
+        "id": 22,
+        "title": "Clean Code",
+        "author": "Robert C. Martin",
+        "pages": 464,
+        "is_read": 0,
+        "genre": "Technology",
+        "cover": "uploads/Clean Code.png"
+    },
+    {
+        "id": 23,
+        "title": "The Pragmatic Programmer",
+        "author": "Hunt & Thomas",
+        "pages": 352,
+        "is_read": 0,
+        "genre": "Technology",
+        "cover": "uploads/The Pragmatic Programmer.png"
+    },
+    {
+        "id": 24,
+        "title": "You Don't Know JS",
+        "author": "Kyle Simpson",
+        "pages": 278,
+        "is_read": 0,
+        "genre": "Technology",
+        "cover": "uploads/You Don't Know JS.png"
+    },
+    {
+        "id": 25,
+        "title": "Structure and Interpretation of Computer Programs",
+        "author": "Abelson & Sussman",
+        "pages": 657,
+        "is_read": 0,
+        "genre": "Technology",
+        "cover": "uploads/Structure and Interpretation of Computer Programs.png"
+    },
+    {
+        "id": 26,
+        "title": "The Mythical Man-Month",
+        "author": "Fred Brooks",
+        "pages": 336,
+        "is_read": 0,
+        "genre": "Technology",
+        "cover": "uploads/The Mythical Man-Month.png"
+    },
+    {
+        "id": 27,
+        "title": "Don't Make Me Think",
+        "author": "Steve Krug",
+        "pages": 216,
+        "is_read": 0,
+        "genre": "Design",
+        "cover": "uploads/Don't Make Me Think.png"
+    },
+    {
+        "id": 28,
+        "title": "The Elements of Typographic Style",
+        "author": "Robert Bringhurst",
+        "pages": 382,
+        "is_read": 0,
+        "genre": "Design",
+        "cover": "uploads/The Elements of Typographic Style.png"
+    },
+    {
+        "id": 29,
+        "title": "Thinking with Type",
+        "author": "Ellen Lupton",
+        "pages": 240,
+        "is_read": 0,
+        "genre": "Design",
+        "cover": "uploads/Thinking with Type.png"
+    },
+    {
+        "id": 30,
+        "title": "Steal Like an Artist",
+        "author": "Austin Kleon",
+        "pages": 160,
+        "is_read": 0,
+        "genre": "Design",
+        "cover": "uploads/Steal Like an Artist.png"
+    },
+    {
+        "id": 31,
+        "title": "Grid Systems in Graphic Design",
+        "author": "Josef Müller-Brockmann",
+        "pages": 176,
+        "is_read": 0,
+        "genre": "Design",
+        "cover": "uploads/Grid Systems in Graphic Design.png"
+    },
+    {
+        "id": 32,
+        "title": "Meditations",
+        "author": "Marcus Aurelius",
+        "pages": 256,
+        "is_read": 0,
+        "genre": "Philosophy",
+        "cover": "uploads/Meditations.png"
+    },
+    {
+        "id": 33,
+        "title": "The Republic",
+        "author": "Plato",
+        "pages": 448,
+        "is_read": 0,
+        "genre": "Philosophy",
+        "cover": "uploads/The Republic.png"
+    },
+    {
+        "id": 34,
+        "title": "Man's Search for Meaning",
+        "author": "Viktor Frankl",
+        "pages": 165,
+        "is_read": 0,
+        "genre": "Philosophy",
+        "cover": "uploads/Man's Search for Meaning.png"
+    },
+    {
+        "id": 35,
+        "title": "Beyond Good and Evil",
+        "author": "Friedrich Nietzsche",
+        "pages": 240,
+        "is_read": 0,
+        "genre": "Philosophy",
+        "cover": "uploads/Beyond Good and Evil.png"
+    },
+    {
+        "id": 36,
+        "title": "The Tao Te Ching",
+        "author": "Lao Tzu",
+        "pages": 160,
+        "is_read": 0,
+        "genre": "Philosophy",
+        "cover": "uploads/The Tao Te Ching.png"
+    }
+]

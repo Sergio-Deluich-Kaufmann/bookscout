@@ -1,0 +1,5 @@
+Put your cover images in this folder (PNG or JPG, up to 10 MB), named as in ../demo_books.json:
+  atomic_habits.png
+  deep_work.png
+  le_petit_prince.png
+The demo uses them through the edit form's "Choose File" button; the server copies them into uploads/.

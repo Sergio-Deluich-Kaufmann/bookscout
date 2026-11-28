@@ -1,0 +1,17 @@
+DEMO ORDER (about 5 minutes). Book details to type are in demo_books.json.
+
+1. Open the page. Say: 36 books come from the database (load.php).
+2. Browse: search "design", pick a category, change Sort by, use the arrows. Footer shows Item x of N.
+3. Insert: press Insert New Book, type "Atomic Habits" details, Choose File = covers/atomic_habits.png, Save.
+   Point out: id was chosen by the database; refresh the page and the book is still there.
+4. Edit: select it, Edit Metadata, change the page count and category, replace the cover, Save.
+5. Read tick: tick Read on a card; refresh to show it stuck.
+6. Rejects: Insert, leave the title empty, Save (asks for a title). Edit, Choose File =
+   not_an_image.png, Save (server refuses: not an image). Cancel.
+7. Delete: select the book, Delete Record, confirm. It is gone from the page and the database.
+8. Save / Load: press Save (backup written to data/books.json), then Load (reloaded from the database).
+9. Optional: open tests/endpoints_test.html and press Run all (PASS/FAIL for each PHP script),
+   then use the JSON-string box to show the server refusing bad data.
+
+AFTER THE DEMO: delete any books you added (select, Delete Record), then press Save so the backup matches.
+Each insert uses up one id, so the next new book may be numbered past 37; that is normal.

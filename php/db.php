@@ -1,5 +1,5 @@
 <?php
-// db.php - opens the MySQL connection ($conn) shared by the other PHP endpoints.
+// db.php: opens the MySQL connection ($conn) shared by the other PHP endpoints.
 // Default XAMPP login: user root, empty password, database book_browser (see sql/books.sql).
 mysqli_report(MYSQLI_REPORT_ERROR | MYSQLI_REPORT_STRICT);
 

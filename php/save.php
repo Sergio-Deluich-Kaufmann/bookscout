@@ -1,7 +1,7 @@
 <?php
-// save.php - POST: receives the full books array as JSON from the page and writes it to ../data/books.json
+// save.php: receives the full books array as JSON from the page and writes it to ../data/books.json
 // as a backup snapshot on the server, then replies {"status": 1, "saved": <count>}.
-// The database stays the source of truth; this file is only a copy of it (and the seed for sql/books.sql).
+// The database stays the source of truth; this file is only a copy of it.
 header('Content-Type: application/json');
 
 function fail($code, $message) {

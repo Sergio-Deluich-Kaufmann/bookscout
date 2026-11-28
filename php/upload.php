@@ -1,5 +1,5 @@
 <?php
-// upload.php - POST (multipart/form-data, field "cover"): saves an uploaded cover image into ../uploads/
+// upload.php: POST (multipart/form-data, field "cover"): saves an uploaded cover image into ../uploads/
 // and replies with its path, e.g. {"success": true, "path": "uploads/my_cover-3f9a1c2b.png"}.
 header('Content-Type: application/json');
 

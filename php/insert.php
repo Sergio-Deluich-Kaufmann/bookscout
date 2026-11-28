@@ -1,5 +1,5 @@
 <?php
-// insert.php - POST: adds a new book row to the books table and returns it (with its new id) as JSON.
+// insert.php: POST: adds a new book row to the books table and returns it (with its new id) as JSON.
 // Expects a JSON body: {"title", "author", "pages", "is_read", "genre", "cover"}.
 require __DIR__ . '/db.php';
 

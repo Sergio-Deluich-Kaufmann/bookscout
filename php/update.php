@@ -1,5 +1,5 @@
 <?php
-// update.php - POST: updates an existing book row (title, author, pages, is_read, genre, cover) by id.
+// update.php: POST: updates an existing book row (title, author, pages, is_read, genre, cover) by id.
 // Expects a JSON body: {"id", "title", "author", "pages", "is_read", "genre", "cover"}
 // and replies with the stored row: {"success": true, "book": {...}}.
 require __DIR__ . '/db.php';

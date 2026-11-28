@@ -1,5 +1,5 @@
 <?php
-// delete.php - POST: deletes a book row from the books table by id.
+// delete.php: POST: deletes a book row from the books table by id.
 // Expects a JSON body like {"id": 12}; replies {"success": true, "deleted": 1}.
 require __DIR__ . '/db.php';
 

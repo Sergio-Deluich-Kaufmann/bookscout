@@ -1,0 +1,38 @@
+[
+    {
+        "title": "Atomic Habits",
+        "author": "James Clear",
+        "pages": 320,
+        "is_read": false,
+        "genre": "self-help",
+        "cover_file": "atomic_habits.png",
+        "note": "normal case"
+    },
+    {
+        "title": "Deep Work",
+        "author": "Cal Newport",
+        "pages": 304,
+        "is_read": true,
+        "genre": "business",
+        "cover_file": "deep_work.png",
+        "note": "tick Read before saving"
+    },
+    {
+        "title": "Le Petit Prince",
+        "author": "Antoine de Saint-Exupéry",
+        "pages": 96,
+        "is_read": false,
+        "genre": "philosophy",
+        "cover_file": "le_petit_prince.png",
+        "note": "accents in the author"
+    },
+    {
+        "title": "Designing Data-Intensive Applications: The Big Ideas Behind Reliable, Scalable, and Maintainable Systems",
+        "author": "Martin Kleppmann",
+        "pages": 616,
+        "is_read": false,
+        "genre": "programming",
+        "cover_file": null,
+        "note": "very long title, no cover"
+    }
+]

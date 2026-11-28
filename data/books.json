@@ -14,7 +14,7 @@
         "author": "Aditya Bhargava",
         "pages": 256,
         "is_read": 0,
-        "genre": "Technology",
+        "genre": "programming",
         "cover": "uploads/grokking_algorithms.png"
     },
     {
@@ -140,7 +140,7 @@
         "author": "Bessel van der Kolk",
         "pages": 464,
         "is_read": 0,
-        "genre": "Psychology",
+        "genre": "psychology",
         "cover": "uploads/The Body Keeps the Score.png"
     },
     {
@@ -149,7 +149,7 @@
         "author": "Robert Cialdini",
         "pages": 336,
         "is_read": 0,
-        "genre": "Psychology",
+        "genre": "psychology",
         "cover": "uploads/Influence.png"
     },
     {
@@ -158,7 +158,7 @@
         "author": "Peter Thiel",
         "pages": 224,
         "is_read": 0,
-        "genre": "Business",
+        "genre": "business",
         "cover": "uploads/Zero to One.png"
     },
     {
@@ -167,7 +167,7 @@
         "author": "Eric Ries",
         "pages": 336,
         "is_read": 0,
-        "genre": "Business",
+        "genre": "business",
         "cover": "uploads/The Lean Startup.png"
     },
     {
@@ -176,7 +176,7 @@
         "author": "Jim Collins",
         "pages": 320,
         "is_read": 0,
-        "genre": "Business",
+        "genre": "business",
         "cover": "uploads/Good to Great.png"
     },
     {
@@ -185,7 +185,7 @@
         "author": "Chris Voss",
         "pages": 288,
         "is_read": 0,
-        "genre": "Business",
+        "genre": "business",
         "cover": "uploads/Never Split the Difference.png"
     },
     {
@@ -194,7 +194,7 @@
         "author": "Robert C. Martin",
         "pages": 464,
         "is_read": 0,
-        "genre": "Technology",
+        "genre": "programming",
         "cover": "uploads/Clean Code.png"
     },
     {
@@ -203,7 +203,7 @@
         "author": "Hunt & Thomas",
         "pages": 352,
         "is_read": 0,
-        "genre": "Technology",
+        "genre": "programming",
         "cover": "uploads/The Pragmatic Programmer.png"
     },
     {
@@ -212,7 +212,7 @@
         "author": "Kyle Simpson",
         "pages": 278,
         "is_read": 0,
-        "genre": "Technology",
+        "genre": "programming",
         "cover": "uploads/You Don't Know JS.png"
     },
     {
@@ -221,7 +221,7 @@
         "author": "Abelson & Sussman",
         "pages": 657,
         "is_read": 0,
-        "genre": "Technology",
+        "genre": "programming",
         "cover": "uploads/Structure and Interpretation of Computer Programs.png"
     },
     {
@@ -230,16 +230,16 @@
         "author": "Fred Brooks",
         "pages": 336,
         "is_read": 0,
-        "genre": "Technology",
+        "genre": "programming",
         "cover": "uploads/The Mythical Man-Month.png"
     },
     {
         "id": 27,
-        "title": "Don't Make Me Think",
+        "title": "Don't Make Me Think Bro",
         "author": "Steve Krug",
         "pages": 216,
         "is_read": 0,
-        "genre": "Design",
+        "genre": "design",
         "cover": "uploads/Don't Make Me Think.png"
     },
     {
@@ -248,7 +248,7 @@
         "author": "Robert Bringhurst",
         "pages": 382,
         "is_read": 0,
-        "genre": "Design",
+        "genre": "design",
         "cover": "uploads/The Elements of Typographic Style.png"
     },
     {
@@ -257,7 +257,7 @@
         "author": "Ellen Lupton",
         "pages": 240,
         "is_read": 0,
-        "genre": "Design",
+        "genre": "design",
         "cover": "uploads/Thinking with Type.png"
     },
     {
@@ -266,7 +266,7 @@
         "author": "Austin Kleon",
         "pages": 160,
         "is_read": 0,
-        "genre": "Design",
+        "genre": "design",
         "cover": "uploads/Steal Like an Artist.png"
     },
     {
@@ -275,7 +275,7 @@
         "author": "Josef Müller-Brockmann",
         "pages": 176,
         "is_read": 0,
-        "genre": "Design",
+        "genre": "design",
         "cover": "uploads/Grid Systems in Graphic Design.png"
     },
     {
@@ -284,7 +284,7 @@
         "author": "Marcus Aurelius",
         "pages": 256,
         "is_read": 0,
-        "genre": "Philosophy",
+        "genre": "philosophy",
         "cover": "uploads/Meditations.png"
     },
     {
@@ -293,7 +293,7 @@
         "author": "Plato",
         "pages": 448,
         "is_read": 0,
-        "genre": "Philosophy",
+        "genre": "philosophy",
         "cover": "uploads/The Republic.png"
     },
     {
@@ -302,7 +302,7 @@
         "author": "Viktor Frankl",
         "pages": 165,
         "is_read": 0,
-        "genre": "Philosophy",
+        "genre": "philosophy",
         "cover": "uploads/Man's Search for Meaning.png"
     },
     {
@@ -311,7 +311,7 @@
         "author": "Friedrich Nietzsche",
         "pages": 240,
         "is_read": 0,
-        "genre": "Philosophy",
+        "genre": "philosophy",
         "cover": "uploads/Beyond Good and Evil.png"
     },
     {
@@ -320,7 +320,7 @@
         "author": "Lao Tzu",
         "pages": 160,
         "is_read": 0,
-        "genre": "Philosophy",
+        "genre": "philosophy",
         "cover": "uploads/The Tao Te Ching.png"
     }
 ]

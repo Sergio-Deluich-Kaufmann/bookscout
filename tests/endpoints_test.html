@@ -28,6 +28,20 @@
     </p>
     <ul id="out"></ul>
 
+    <h2>Send a JSON string to save.php</h2>
+    <p>Pick a sample (or type your own), then send it. The bad ones must be refused with a message and no file change.
+        The valid sample overwrites <code>data/books.json</code> with 2 sample books; press Save in the app afterwards to restore the backup.</p>
+    <p>
+        <button data-sample="valid">Valid sample</button>
+        <button data-sample="emptyTitle">Empty title</button>
+        <button data-sample="repeatedId">Repeated id</button>
+        <button data-sample="badGenre">Wrong category</button>
+        <button data-sample="broken">Broken JSON</button>
+    </p>
+    <textarea id="json" rows="9" style="width: 100%; font-family: monospace;"></textarea>
+    <p><button id="send"><b>Send to save.php</b></button></p>
+    <pre id="reply"></pre>
+
     <script>
         var out = document.getElementById('out');
         var state = { id: null };   // id of the throwaway book made by the insert test
@@ -98,6 +112,33 @@
             ['load', 'insert', 'update', 'remove', 'save'].reduce(function (chain, name) {
                 return chain.then(function () { return tests[name](); });
             }, Promise.resolve());
+        });
+
+        // ready-made JSON strings for save.php
+        var one = { id: 1, title: 'Sample one', author: 'Sample author', pages: 100, is_read: 0, genre: 'design', cover: '' };
+        var two = { id: 2, title: 'Sample two', author: 'Sample author', pages: 200, is_read: 1, genre: 'business', cover: '' };
+        var samples = {
+            valid: JSON.stringify([one, two], null, 2),
+            emptyTitle: JSON.stringify([Object.assign({}, one, { title: '' })], null, 2),
+            repeatedId: JSON.stringify([one, Object.assign({}, two, { id: 1 })], null, 2),
+            badGenre: JSON.stringify([Object.assign({}, one, { genre: 'cooking' })], null, 2),
+            broken: '[{"id": 1, "title": "Cut off'
+        };
+        var jsonBox = document.getElementById('json');
+
+        document.querySelectorAll('[data-sample]').forEach(function (b) {
+            b.addEventListener('click', function () { jsonBox.value = samples[b.dataset.sample]; });
+        });
+
+        // send the text exactly as typed, so even broken JSON reaches the server
+        document.getElementById('send').addEventListener('click', function () {
+            fetch('../php/save.php', {
+                method: 'POST', headers: { 'Content-Type': 'application/json' }, body: jsonBox.value
+            }).then(function (r) {
+                return r.text().then(function (text) {
+                    document.getElementById('reply').textContent = 'HTTP ' + r.status + '\n' + text;
+                });
+            });
         });
     </script>
 </body>

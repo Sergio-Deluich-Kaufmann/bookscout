@@ -1,5 +1,5 @@
 <?php
-// load.php - GET: reads all books from the database and echoes them as a JSON array
+// load.php: GET: reads all books from the database and echoes them as a JSON array
 // for the fetch() call in data_browser.js.
 require __DIR__ . '/db.php';
 

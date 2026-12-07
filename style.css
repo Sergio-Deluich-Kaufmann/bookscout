@@ -303,7 +303,7 @@ svg.lucide {
 }
 
 /* as many columns as fit, from 240px wide up to --max-cols across;
-   data_browser.js reads the column count to size each page */
+   index.js reads the column count to size each page */
 .book-grid {
     --gap: 22px;
     --max-cols: 4;
